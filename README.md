@@ -240,6 +240,7 @@ npm run dev     # 启动 Vite 开发服务器
 │  └──────────────────────────────────────────────────┘   │
 └─────────────────────────────────────────────────────────┘
 ```
+<img width="1372" height="877" alt="image" src="https://github.com/user-attachments/assets/89437bc3-90c1-4074-95e4-a2fa79d86d9a" />
 
 ### 模块隔离规则
 
@@ -276,16 +277,19 @@ pyinstaller --windowed --onedir --name "无限链接 V5.0" ^
 - Coze Bot 自动提取原文
 - 按选定平台风格 + 人设画像进行 AI 仿写
 - 支持多平台：小红书图文、小红书口播、抖音口播、朋友圈、公众号
+<img width="1086" height="840" alt="image" src="https://github.com/user-attachments/assets/e22515f3-866b-4c18-91dc-c8f284b82403" />
 
 ### 2. GPT Image（V4.0）
 - 文生图 / 图生图 / 扩图 / 变体
 - 基于 apimart.ai API
 - 独立的配置面板和输出目录
+<img width="1016" height="773" alt="image" src="https://github.com/user-attachments/assets/a38ba1e2-420b-4e4b-8c99-b13fba738876" />
 
 ### 3. 家纺 AI 摄影（V4.0）
 - 家纺行业专用的 AI 摄影工作流
 - 模特换装、场景搭设
 - 文生图 + 图生图
+<img width="981" height="794" alt="image" src="https://github.com/user-attachments/assets/10178b8a-59c0-41a8-b814-a8eea432c2a9" />
 
 ### 4. Canvas 裂变画布（V5.0）
 - 见上方 [功能特性](#canvas-裂变画布v50-新增)
