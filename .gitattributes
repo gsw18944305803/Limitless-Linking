@@ -1,0 +1,18 @@
+# Auto detect text files and normalize line endings
+* text=auto
+
+# Git LFS - 大型二进制文件
+src/canvas_module/ffmpeg/bin/ffmpeg.exe filter=lfs diff=lfs merge=lfs -text
+src/canvas_module/ffmpeg/bin/ffprobe.exe filter=lfs diff=lfs merge=lfs -text
+
+# Binary files (not text)
+*.exe binary
+*.dll binary
+*.pyd binary
+*.so binary
+*.jpg binary
+*.png binary
+*.ico binary
+*.mp4 binary
+*.mov binary
+*.zip binary

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/*.egg
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyInstaller build artifacts (keep source code only)
+*.spec
+build/
+
+# Logs
+logs/
+*.log
+
+# Config overrides (local user data, not tracked)
+dist/config/config.local.json
+dist/config/user_*

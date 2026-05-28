@@ -1,0 +1,22 @@
+创建时间: 2026-05-21 10:17:23
+来源: 变高清，重点修复皮肤纹理和眼睛的清晰度，保持自然_2K_202605191820.jpg
+平台: 生图提示词
+业务: 风格仿照
+保存: 是
+状态: 成功
+--------------------
+🖼️ 画面深度分析
+主体 (Subject): 20岁左右的东亚男性，留着利落的黑色短发，面部带有淡雀斑，神态沉稳直视镜头，左手插在深蓝色水洗牛仔飞行员夹克的口袋中，右手自然下垂；夹克带有黑色罗纹领口、袖口与下摆，下身搭配纯白色棉质直筒长裤。
+
+构图 (Composition): 中景（Medium shot），平视视角（Eye-level shot），框架式构图，人物居于画面中心，两侧的镀铬支架与木质立板形成视觉框，突出主体。
+
+色彩与光效 (Color & Lighting): 低饱和柔和色调，主色为牛仔蓝、纯净白与背景的暖棕沙漠色；采用明亮柔和的棚拍自然光，光线均匀覆盖人物正面，阴影柔和无强烈明暗反差，营造干净简约的质感。
+
+材质与纹理 (Texture): 水洗丹宁夹克带有自然做旧纹理，白色长裤是平滑棉质面料，黑色罗纹边为弹性针织质感；镀铬支架是光滑金属质感，木质立板带有哑光自然木纹。
+
+🚀 复制即用 Prompt (Midjourney/SD)
+20-year-old East Asian man with short neat black hair and faint freckles on face, calm expression looking directly at camera, left hand in pocket of dark blue washed denim bomber jacket with black ribbed cuffs, collar and hem, right hand hanging naturally, wearing white straight-leg cotton trousers, standing in studio with desert landscape backdrop between wooden panels and chrome studio stands, soft bright studio natural lighting, even illumination, soft shadows, low-saturated color palette, minimalist fashion photography, clean aesthetic, hyper-realistic, 85mm lens, f/2.2, sharp focus, high detail, professional fashion shoot, Octane Render
+
+💡 进阶建议
+1. 将背景替换为真实沙漠户外场景，搭配侧逆光打光，可增强人物立体感与旷野氛围感；
+2. 把深蓝色牛仔夹克换成做旧浅蓝款，搭配同色系工装长裤，能打造复古工装风格。

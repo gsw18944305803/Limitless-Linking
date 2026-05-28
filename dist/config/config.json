@@ -1,0 +1,22 @@
+{
+    "active_profile_slot": "用户2",
+    "profiles": {
+        "用户2": {
+            "name": "小🐏",
+            "tone": "",
+            "personality": "",
+            "avatar": "💻",
+            "hobbies": "",
+            "habits": "",
+            "emoji_level": "",
+            "prefer_words": "",
+            "avoid_words": "",
+            "default_platform": "小红书图文"
+        }
+    },
+    "preferences": {
+        "default_platform": "小红书图文"
+    },
+    "ai_api_token": "NFQ3HWVZPgRldm19NFQHUX0AJSlvXCEgXn5BKhJ1HnAgfiILTwMpOXJzATAoZDFzHXAydwJxFnIEcXMLDn8CRQJCCjM=",
+    "coze_api_token": "NFQ3HWVZPgRldm19NFQHUX0AJSlvXCEgXn5BKhJ1HnAgfiILTwMpOXJzATAoZDFzHXAydwJxFnIEcXMLDn8CRQJCCjM="
+}

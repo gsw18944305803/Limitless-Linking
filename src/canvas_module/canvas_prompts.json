@@ -1,0 +1,53 @@
+{
+  "templates": {
+    "txt2img": {
+      "name": "文生图",
+      "description": "输入文字生成图片",
+      "api": "images.generations",
+      "params": ["prompt", "size", "quality", "n"],
+      "defaults": {
+        "model": "gpt-image-2",
+        "size": "1024x1024",
+        "quality": "standard",
+        "n": 1
+      }
+    },
+    "img2img": {
+      "name": "裂变变体",
+      "description": "基于图片生成变体，保持构图稍作变化",
+      "api": "images.edits",
+      "params": ["image", "prompt", "n"],
+      "defaults": {
+        "model": "gpt-image-2",
+        "n": 4,
+        "size": "1024x1024"
+      }
+    },
+    "remove_bg": {
+      "name": "去背景",
+      "description": "移除图片背景",
+      "api": "images.edits",
+      "params": ["image"],
+      "defaults": {}
+    },
+    "outpaint": {
+      "name": "一键扩图",
+      "description": "向指定方向扩展图片",
+      "api": "images.edits",
+      "params": ["image", "direction"],
+      "defaults": {
+        "direction": "all"
+      }
+    },
+    "img2video": {
+      "name": "图转视频",
+      "description": "将静态图片转为短视频（预留 Seedance API）",
+      "api": "seedance.video",
+      "params": ["image", "duration", "style"],
+      "defaults": {
+        "duration": "4s",
+        "style": "smooth"
+      }
+    }
+  }
+}
